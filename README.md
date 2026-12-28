@@ -28,6 +28,7 @@ Tools
 - [Mandibule](https://bitbucket.org/mandibule/mandibule), an Odoo Model browser ([doc](http://mandibule.bitbucket.org/)).
 - [OdooRPC](https://github.com/osiell/odoorpc) is a Python JSON-RPC library which aims to provide an easy way to remotely pilot and manage an Odoo server.
 - [Odoo Code Search](http://www.odoo-code-search.com/). A searchable index of odoo source code.
+- [odoo-conf-check](https://github.com/ulonia/odoo-conf-check): Zero-dependency MIT CLI (PyPI and npm) to size worker and memory limits, test dbfilter regexes, and audit production config files.
 
 RAD
 ---
